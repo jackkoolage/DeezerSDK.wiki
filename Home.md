@@ -1,6 +1,7 @@
 ## DeezerSDK
 
 `Download:`[https://github.com/jackkoolage/DeezerSDK/releases](https://github.com/jackkoolage/DeezerSDK/releases)<br>
+`Help:`[https://github.com/jackkoolage/DeezerSDK/wiki](https://github.com/jackkoolage/DeezerSDK/wiki)<br>
 `NuGet:`
 [![NuGet](https://img.shields.io/nuget/v/DeQmaTech.DeezerSDK.svg?style=flat-square&logo=nuget)](https://www.nuget.org/packages/DeQmaTech.DeezerSDK)<br>
 
