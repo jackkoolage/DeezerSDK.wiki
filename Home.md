@@ -15,3 +15,9 @@
 
 
 # List of functions:
+**Token**
+GetAccessToken
+GetVerificationCode
+ExchangingVerificationCodeForAToken
+Register
+
